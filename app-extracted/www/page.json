@@ -1,0 +1,12 @@
+{
+  "source": "ui/ (esta rama)",
+  "release": "alpha14.1",
+  "build": "2026-12-09",
+  "version": "14.1.0",
+  "protected": true,
+  "srcSha256": {
+    "tankg.html": "2453d5311258116e7f3e1c304a3c1708cd3637cc6c412ff81db279ba75ceecbe",
+    "index.html": "2453d5311258116e7f3e1c304a3c1708cd3637cc6c412ff81db279ba75ceecbe",
+    "nam2chip.js": "66bfd086557d1512deaacd0b34a5f801d1c76b1afed44ec07fc3b1384965c9c3"
+  }
+}

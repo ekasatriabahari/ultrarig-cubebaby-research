@@ -1,0 +1,14 @@
+{
+  "name": "ultrarig-cube-test",
+  "productName": "UltraRig Cube Editor",
+  "version": "14.1.0-cube.a4875c25",
+  "private": true,
+  "main": "main.js",
+  "description": "UltraRig Cube Editor",
+  "author": {
+    "name": "UltraRig",
+    "email": "news@ultrarig.app"
+  },
+  "homepage": "https://ultrarig.app",
+  "ultrarigChannel": "cube-test"
+}
