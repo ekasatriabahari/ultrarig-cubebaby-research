@@ -1,0 +1,25 @@
+﻿ULTRARIG CUBE TEST (14.1.0-cube.a4875c25)
+
+ESPAÑOL
+1. Descomprime el zip: clic derecho > Extraer todo. No lo abras desde adentro del zip.
+2. Cierra CubeSuite, Chrome y cualquier otro programa que use la Cube.
+3. Conecta la Cube por USB y préndela normal, sin apretar nada.
+4. Abre "UltraRig Cube Editor.exe" y toca Connect. La próxima vez se conecta solo.
+
+- "Windows protegió su PC": toca Más información > Ejecutar de todas formas. Sale porque el programa todavía no está firmado.
+- Un programa de música no puede usar el MIDI de la Cube al mismo tiempo. Cierra uno antes de abrir el otro.
+- La Cube tiene que tener UltraRig instalado.
+- No instala nada ni cambia tu UltraRig Editor. Para sacarlo, borra la carpeta.
+- ¿Algo anda mal? Con la ruedita de Settings: Help > Send report to the developer.
+
+ENGLISH
+1. Unzip the file: right-click > Extract All. Don't open it from inside the zip.
+2. Close CubeSuite, Chrome and any other program that uses the Cube.
+3. Plug in the Cube over USB and turn it on as usual. Don't hold any footswitch.
+4. Open "UltraRig Cube Editor.exe" and click Connect. Next time it connects by itself.
+
+- "Windows protected your PC": click More info > Run anyway. You see it because the program is not signed yet.
+- A music program can't use the Cube's MIDI at the same time. Close one before you open the other.
+- The Cube needs UltraRig installed.
+- It installs nothing and doesn't change your UltraRig Editor. To remove it, delete the folder.
+- Something wrong? Open Settings (the gear): Help > Send report to the developer.
